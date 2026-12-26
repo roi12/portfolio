@@ -28,7 +28,7 @@ export type Translation = {
 const en: Translation = {
   nav: { work: "Work", about: "About", experience: "Experience", contact: "Contact", label: "Main navigation" },
   language: { label: "Language", english: "EN", italian: "IT" },
-  location: "Currently in Sydney",
+  location: "Currently in Minori, Salerno",
   skip: "Skip to content",
   hero: { eyebrow: "BUSINESS THINKING. HANDS-ON BUILDING.", titleBefore: "I build digital products", titleAfter: "growth systems.", description: "I combine technology, data and digital acquisition to turn business ideas into working products — and working products into measurable growth.", work: "View selected work", contact: "Get in touch", currently: "CURRENTLY", msc: "MSc Business Administration & Data Science", mscSchool: "Copenhagen Business School", mba: "MBA Exchange", mbaSchool: "AGSM / UNSW, Sydney", productData: "PRODUCT × DATA × ACQUISITION", scroll: "SCROLL TO EXPLORE ↓" },
   work: { eyebrow: "01 / SELECTED WORK", titleBefore: "Ideas into products.", titleAfter: "Products into progress.", description: "Three different business challenges.\nOne connected approach: build, measure, improve.", explore: "Explore the case study" },
@@ -54,7 +54,7 @@ const en: Translation = {
 const it: Translation = {
   ...en,
   nav: { work: "Lavori", about: "Profilo", experience: "Esperienza", contact: "Contatti", label: "Navigazione principale" },
-  location: "Attualmente a Sydney",
+  location: "Attualmente a Minori, Salerno",
   skip: "Vai al contenuto",
   hero: { ...en.hero, eyebrow: "PENSIERO BUSINESS. COSTRUZIONE CONCRETA.", titleBefore: "Costruisco prodotti digitali", titleAfter: "e sistemi di crescita.", description: "Unisco tecnologia, dati e acquisizione digitale per trasformare idee di business in prodotti funzionanti — e i prodotti in crescita misurabile.", work: "Vedi i progetti", contact: "Parliamone", currently: "ATTUALMENTE", msc: "MSc Business Administration & Data Science", mba: "MBA Exchange", productData: "PRODOTTO × DATI × ACQUISIZIONE", scroll: "SCORRI PER ESPLORARE ↓" },
   work: { ...en.work, eyebrow: "01 / PROGETTI SELEZIONATI", titleBefore: "Idee in prodotti.", titleAfter: "Prodotti in progresso.", description: "Tre sfide di business diverse.\nUn approccio connesso: costruire, misurare, migliorare.", explore: "Scopri il caso studio" },
